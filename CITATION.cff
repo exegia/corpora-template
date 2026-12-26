@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it using the metadata from this file.
+type: software
+title: corpora-template
+authors:
+- family-names: De Freitas
+  given-names: Emmanuel
+repository-code: https://github.com/exegia/corpora-template
+abstract: Template repository for Corpora projects, including the shared release workflow.
+license: MIT
